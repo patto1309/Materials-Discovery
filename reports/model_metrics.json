@@ -1,0 +1,139 @@
+{
+  "n_samples": 21747,
+  "n_features": 77,
+  "targets": {
+    "formation_energy_per_atom": {
+      "group_cv": {
+        "mean_baseline": {
+          "MAE": 0.7290739660222414,
+          "RMSE": 1.0031857137714302,
+          "R2": -0.006381576315104498
+        },
+        "ridge": {
+          "MAE": 0.2569800053861348,
+          "RMSE": 0.5114668925068715,
+          "R2": 0.7384016178693615
+        },
+        "random_forest": {
+          "MAE": 0.20907731533191679,
+          "RMSE": 0.4689430116747296,
+          "R2": 0.780092451801432
+        },
+        "lightgbm": {
+          "MAE": 0.1946049085690193,
+          "RMSE": 0.45520907758511864,
+          "R2": 0.7927846956841031
+        }
+      },
+      "random_cv": {
+        "lightgbm": {
+          "MAE": 0.16946850121678625,
+          "RMSE": 0.4845117965182448,
+          "R2": 0.7652483190346604
+        }
+      },
+      "quantile_interval_group_cv": {
+        "nominal": 0.9,
+        "empirical_coverage": 0.7589552581965329,
+        "mean_width": 0.7169819850934775
+      }
+    },
+    "band_gap": {
+      "group_cv": {
+        "mean_baseline": {
+          "MAE": 0.8263459498279975,
+          "RMSE": 1.003107554119356,
+          "R2": -0.006224765130961707
+        },
+        "ridge": {
+          "MAE": 0.6709023260835708,
+          "RMSE": 0.8405681677625243,
+          "R2": 0.293445155344602
+        },
+        "random_forest": {
+          "MAE": 0.5098242724208873,
+          "RMSE": 0.6915577709479629,
+          "R2": 0.5217478494416535
+        },
+        "lightgbm": {
+          "MAE": 0.4764705616713569,
+          "RMSE": 0.6657596456503178,
+          "R2": 0.5567640942237195
+        }
+      },
+      "random_cv": {
+        "lightgbm": {
+          "MAE": 0.3226421186251699,
+          "RMSE": 0.5080521594646306,
+          "R2": 0.7418830032634166
+        }
+      },
+      "quantile_interval_group_cv": {
+        "nominal": 0.9,
+        "empirical_coverage": 0.7597369752149722,
+        "mean_width": 1.654825459575482
+      }
+    },
+    "is_metal": {
+      "group_cv": {
+        "majority_baseline": {
+          "ROC_AUC": 0.5,
+          "accuracy": 0.700786315353842,
+          "F1": 0.0
+        },
+        "logistic": {
+          "ROC_AUC": 0.7721273718148072,
+          "accuracy": 0.7684738124798823,
+          "F1": 0.4697209057398631
+        },
+        "lightgbm": {
+          "ROC_AUC": 0.8089797399691107,
+          "accuracy": 0.7858555203016508,
+          "F1": 0.5745866447428519
+        }
+      }
+    }
+  },
+  "label_leakage_demo": {
+    "rule": "is_semiconductor == (0 < band_gap_z <= 4)",
+    "accuracy_of_rule": 1.0,
+    "message": "A one line rule reproduces the label perfectly, so it carries no new information."
+  },
+  "top_features_by_gain": {
+    "formation_energy_per_atom": {
+      "X_max": 0.3362,
+      "X_range": 0.164,
+      "group_max": 0.0321,
+      "X_dev": 0.0319,
+      "molar_volume_dev": 0.0312,
+      "molar_volume_min": 0.0251,
+      "mendeleev_no_range": 0.0166,
+      "Z_dev": 0.0155,
+      "electron_affinity_dev": 0.0143,
+      "melting_point_range": 0.0139,
+      "group_range": 0.0132,
+      "melting_point_dev": 0.0128,
+      "melting_point_max": 0.0117,
+      "atomic_mass_dev": 0.0117,
+      "molar_volume_mean": 0.0115
+    },
+    "band_gap": {
+      "frac_tm": 0.1372,
+      "frac_d_block": 0.0643,
+      "X_mean": 0.0475,
+      "molar_volume_min": 0.0418,
+      "electron_affinity_dev": 0.038,
+      "Z_max": 0.0291,
+      "group_dev": 0.0289,
+      "atomic_radius_mean": 0.0289,
+      "electron_affinity_mean": 0.0272,
+      "frac_O": 0.0257,
+      "ionization_energy_mean": 0.0218,
+      "X_dev": 0.0214,
+      "melting_point_mean": 0.0209,
+      "mendeleev_no_range": 0.0197,
+      "atomic_radius_dev": 0.0195
+    }
+  },
+  "runtime_seconds": 161.2
+}

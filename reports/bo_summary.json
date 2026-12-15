@@ -1,0 +1,51 @@
+{
+  "screening": {
+    "objective": {
+      "formation_energy_per_atom": -1.0,
+      "band_gap": 0.5,
+      "density": -0.25
+    },
+    "pool_size": 21747,
+    "budget_experiments": 170,
+    "top100_threshold_objective": 3.0225757504935142,
+    "true_best_objective": 4.491467102483718,
+    "final_by_strategy": {
+      "ei_gp": {
+        "top100_found_mean": 30.4,
+        "top100_found_std": 11.09754727656321,
+        "best_true_found_mean": 4.241044877188041
+      },
+      "ei_rf": {
+        "top100_found_mean": 30.7,
+        "top100_found_std": 12.147702114666242,
+        "best_true_found_mean": 4.249657122032214
+      },
+      "greedy_rf": {
+        "top100_found_mean": 35.8,
+        "top100_found_std": 20.7300104518385,
+        "best_true_found_mean": 4.0751162624873745
+      },
+      "random": {
+        "top100_found_mean": 0.5,
+        "top100_found_std": 0.8498365855987975,
+        "best_true_found_mean": 3.066248255719782
+      },
+      "ucb_gp": {
+        "top100_found_mean": 30.9,
+        "top100_found_std": 9.109823757290197,
+        "best_true_found_mean": 4.287409423262138
+      }
+    },
+    "expected_top100_found_random": 0.78,
+    "headline": "greedy_rf found 35.8 of the top 100 materials (out of 21747) in 170 experiments; random search is expected to find 0.8."
+  },
+  "synthesis": {
+    "experiments": 25,
+    "seeds": 10,
+    "final_best_purity_mean": {
+      "bayesian_opt": 96.79,
+      "random_search": 82.19
+    }
+  },
+  "runtime_seconds": 96.9
+}

@@ -1,0 +1,45 @@
+{
+  "schema_problems": [],
+  "rows_raw": 86988,
+  "exact_duplicate_rows": 65241,
+  "unique_material_ids": 21747,
+  "ids_with_conflicting_values": 0,
+  "rows_after_dedupe": 21747,
+  "unique_formulas": 9523,
+  "polymorph_note": "Several materials share one formula (polymorphs). Composition only features cannot tell them apart, which sets a floor on achievable model error.",
+  "element_list_vs_formula_mismatches": 0,
+  "n_elements_mismatches": 0,
+  "unique_chemical_systems": 3396,
+  "numeric_columns_are_standardized": {
+    "formation_energy_per_atom": {
+      "mean": 0.0,
+      "std": 1.0
+    },
+    "energy_per_atom": {
+      "mean": 0.0,
+      "std": 1.0
+    },
+    "band_gap": {
+      "mean": 0.0,
+      "std": 1.0
+    },
+    "density": {
+      "mean": -0.0,
+      "std": 1.0
+    },
+    "volume": {
+      "mean": -0.0,
+      "std": 1.0
+    }
+  },
+  "metal_fraction": 0.2992,
+  "semiconductor_label_audit": {
+    "materials_with_real_gap_but_negative_z": 6809,
+    "of_those_labelled_semiconductor": 0,
+    "label_equals_(0 < z_gap <= 4)": 1.0,
+    "decision": "is_semiconductor treated as unreliable; is_metal used as the classification target."
+  },
+  "feature_count": 77,
+  "features_with_missing_values": {},
+  "runtime_seconds": 2.5
+}
