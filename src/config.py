@@ -1,7 +1,6 @@
 """Central configuration: paths, column names, random seeds.
 
-Keeping every path and constant in one place is a small habit that hiring
-managers notice: it makes the project reproducible and easy to change.
+Keeping every path and constant in one place as it makes the project reproducible and easy to change.
 """
 from pathlib import Path
 
