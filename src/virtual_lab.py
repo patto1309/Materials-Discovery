@@ -12,7 +12,7 @@ Two labs are provided:
   1. ScreeningLab   picks materials from a finite candidate pool (discrete).
   2. SynthesisLab   optimizes continuous recipe settings for one material.
 
-IMPORTANT honesty note for the README and interviews: the screening lab uses
+The screening lab uses
 the real (DFT computed) values from the dataset as ground truth. The synthesis
 lab response surface is synthetic, designed to look like typical solid state
 synthesis behaviour. It is a test bed for algorithms, not a chemistry model.
