@@ -2,7 +2,7 @@
 
 Run:  python -m src.bo_engine
 
-The loop (Design, Make, Test, Analyze, the same cycle Dunia automates):
+The loop (Design, Make, Test, Analyze):
   1. Analyze : fit a surrogate model on all measurements so far.
   2. Design  : score every untested candidate with an acquisition function
                that balances exploitation (high predicted value) and
